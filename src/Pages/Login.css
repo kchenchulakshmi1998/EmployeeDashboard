@@ -1,0 +1,71 @@
+/* Centers the login box horizontally */
+.login-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+}
+
+/* Login Card / Box */
+.login-box {
+  width: 340px;
+  padding: 25px 28px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+}
+
+/* App Title */
+.in {
+  text-align: center;
+}
+
+.in h2 {
+  margin: 0 0 10px 0;
+  color:red;
+}
+
+/* Login heading */
+.input h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color:blue;
+}
+
+/* Input fields */
+.input input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Focus effect */
+.input input:focus {
+  border-color: #5b8cf1;
+}
+
+/* Button wrapper */
+.btn {
+  margin-top: 5px;
+}
+
+/* Button styling */
+.btn button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #5b8cf1;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Hover effect */
+.btn button:hover {
+  background: #3b6fd6;
+}
